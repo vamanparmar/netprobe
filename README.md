@@ -489,7 +489,7 @@ See [LICENSE](LICENSE) for full details.
 
 <br/>
 
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/netprobe?style=social)](https://github.com/yourusername/netprobe)
-[![GitHub forks](https://img.shields.io/github/forks/yourusername/netprobe?style=social)](https://github.com/yourusername/netprobe/fork)
+[![GitHub stars](https://img.shields.io/github/stars/vamanparmar/netprobe?style=social)](https://github.com/vamanparmar/netprobe)
+[![GitHub forks](https://img.shields.io/github/forks/vamanparmar/netprobe?style=social)](https://github.com/vamanparmar/netprobe/fork)
 
 </div>
