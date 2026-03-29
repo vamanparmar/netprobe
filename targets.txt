@@ -1,0 +1,7 @@
+# NetProbe — Target List
+# One target per line. Lines starting with # are ignored.
+# Supports: IP addresses, hostnames, URLs
+
+scanme.nmap.org
+# 192.168.1.1
+# https://example.com
